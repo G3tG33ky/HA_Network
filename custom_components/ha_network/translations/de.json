@@ -1,0 +1,15 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "PC hinzufügen",
+                "description": "Richte einen PC für Wake-on-LAN und die Überwachung des Onlinestatus ein.",
+                "data": {
+                    "name": "Name",
+                    "ip_address": "IP-Adresse",
+                    "mac_address": "MAC-Adresse"
+                }
+            }
+        }
+    }
+}
